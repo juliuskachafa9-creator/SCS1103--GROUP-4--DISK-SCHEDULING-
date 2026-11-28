@@ -64,20 +64,30 @@ https://ftp.pdl.cmu.edu/pub/datasets/Baleen24/
 
 
 ## Methodology
+This project uses the Design Science Research (DSR)
+methodology. This approach involves identifying a
+problem, developing a solution and evaluating whether
+the solution works.
+
+The project follows six activities which are:
+
+1. Problem Identification:
+   Identify how inefficient disk scheduling can increase
+   disk-head movement and delay data retrieval.
+2. Objectives:
+   Establish the objectives of comparing FCFS, SSTF
+   and SCAN disk scheduling algorithms.
 3. Design and Development:
    Develop a Python-based disk scheduling simulator
    that implements the three algorithms.
-
 4. Demonstration:
    Run the simulator using storage request sequences
    prepared from the selected dataset and generated
    test workloads.
-
 5. Evaluation:
    Compare the algorithms using performance measures
    such as total head movement, average movement per
    request, execution time and requests completed.
-
 6. Communication:
    Present the findings through the research report,
    GitHub repository and group presentation.
